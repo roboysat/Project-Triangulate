@@ -1,0 +1,127 @@
+You are an expert front-end developer with a keen eye for modern, professional UI/UX design. Your task is to create a single-file, interactive HTML prototype for a high-stakes pitch. The application is a sophisticated intelligence dashboard for the Narcotics Control Bureau (NCB) of India, codenamed "Project Triangulate."
+
+The goal is to create a visually convincing illusion of a powerful, live application. It must look official, important, and modern—not like a typical old government website. The entire prototype, including all HTML, CSS (using Tailwind CSS via CDN), and JavaScript, must be in a single index.html file. There will be no backend; all data is hardcoded.
+
+1. Visual Design & UI/UX Principles:
+
+    Theme: A professional, dark-themed dashboard. This conveys seriousness and is easy on the eyes.
+
+    Color Palette:
+
+        Background: Deep navy blues (bg-slate-900) and charcoal grays (bg-slate-800 for cards).
+
+        Text: Crisp white (text-white) and light gray (text-slate-300).
+
+        Accents: A strong, official blue (#007bff or a Tailwind blue-500) for buttons and interactive elements.
+
+        Alerts: Amber/yellow for warnings (text-amber-400) and a deep crimson red (text-red-500) for critical alerts like a NIDAAN database match.
+
+    Typography: Use the "Inter" font from Google Fonts. It's clean, modern, and highly legible.
+
+    Layout: A clean, spacious, multi-column layout using flexbox or grid. Use cards with subtle borders (border-slate-700) and rounded corners to organize information.
+
+    Branding: Include the official NCB logo (you can use a placeholder URL for the logo, for example: https://placehold.co/100x100/FFFFFF/000000?text=NCB+Logo) and the project title "Project Triangulate" in the header.
+
+2. Core Functionality & User Flow:
+
+The prototype will simulate a single, linear user journey in three steps:
+
+Step 1: The Main Dashboard (Initial View)
+
+    Display a clean page with a header containing the NCB logo and "Project Triangulate."
+
+    The central focus is a large search input field.
+
+    The input field should be pre-filled with a demo Telegram channel link: https://t.me/demo_drug_channel_xyz
+
+    Below the input is a primary button labeled "Analyze." The button should initially be active.
+
+Step 2: Simulating the Analysis
+
+    When the "Analyze" button is clicked, it should become disabled and show a loading state (e.g., "Analyzing...").
+
+    Simultaneously, a progress bar should appear and fill up over 3 seconds to simulate the system gathering intelligence.
+
+    After 3 seconds, hide the search bar and progress bar, and smoothly fade in the "Results Dashboard."
+
+Step 3: The Results Dashboard (The "Wow" Moment)
+
+This screen is the core of the demo and should be organized into a three-column layout.
+
+    Left Column: Channel Profile & Metadata
+
+        A card titled "Channel Profile."
+
+        Display the following hardcoded data:
+
+            Channel Name: Mumbai MDMA Express
+
+            Platform: Telegram
+
+            Subscribers: 1,482
+
+            Date Created: 2024-07-11
+
+            Admins: Display 2-3 admin profiles with placeholder avatars, usernames (e.g., @synth_king, @mira_road_connect), and status (e.g., "Active").
+
+    Center Column: Live Post Analysis
+
+        A card titled "Real-Time Post Monitoring."
+
+        This should be a scrollable feed of 4-5 demo messages.
+
+        Crucially, highlight certain messages and keywords. For example:
+
+            A message saying "Fresh stock of MDMA available. DM for price." should have "MDMA" highlighted in amber.
+
+            A message saying "Payment via BTC wallet: 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa" should have the wallet address highlighted.
+
+    Right Column: Extracted Intelligence & NIDAAN Alerts (Most Important Column)
+
+        A card titled "Extracted Entities."
+
+        List entities extracted from the posts:
+
+            Phone Number: +91 98XXXXXX01
+
+            Crypto Wallet (BTC): 1A1zP1eP5QGefi2DMPTfTL5SLmv7DivfNa
+
+        Below this, a prominent card titled "NIDAAN Database Alert." This card should have a red border.
+
+            Inside, display a large, bold, red icon (like a warning triangle) and the text:
+
+                CRITICAL MATCH FOUND
+
+                Entity: +91 98XXXXXX01
+
+                Subject Name: Rakesh Sharma (Alias: 'Raka')
+
+                Prior Offenses: 3 (Possession, Trafficking)
+
+                Status: High-Priority Target
+
+        At the bottom of this column, add a primary blue button: "Visualize Network."
+
+Step 4: The Network Visualization Modal
+
+    When the "Visualize Network" button is clicked, display a full-screen modal with a dark background.
+
+    Inside the modal, create a simple, elegant network graph using basic HTML divs for nodes and SVG lines for the connections.
+
+    The graph should show the following hardcoded relationships:
+
+        A central node for the channel "Mumbai MDMA Express."
+
+        Nodes for the admins (@synth_king, @mira_road_connect).
+
+        A node for the phone number +91 98XXXXXX01.
+
+        A node for "Rakesh Sharma" (the NIDAAN identity).
+
+        Lines connecting @synth_king to the channel.
+
+        Lines connecting the phone number to @mira_road_connect.
+
+        A thick, pulsating red line connecting the phone number to the "Rakesh Sharma" node, visually showing the critical link.
+
+    Include a "Close" button in the top-right of the modal.
