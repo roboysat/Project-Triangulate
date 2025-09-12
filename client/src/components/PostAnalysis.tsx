@@ -51,7 +51,9 @@ function highlightText(text: string, highlights: string[]) {
   
   let highlightedText = text;
   highlights.forEach(highlight => {
-    const regex = new RegExp(`(${highlight})`, 'gi');
+    // Escape special regex characters
+    const escapedHighlight = highlight.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(`(${escapedHighlight})`, 'gi');
     highlightedText = highlightedText.replace(regex, '<mark class="bg-warning/30 text-warning font-medium px-1 rounded">$1</mark>');
   });
   
